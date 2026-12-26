@@ -1,0 +1,168 @@
+{
+  "round": 2,
+  "state": "scored",
+  "opensAt": "2026-12-15T15:30:00+00:00",
+  "closesAt": "2026-12-16T18:30:00+00:00",
+  "title": "The Snowball Truce",
+  "params": ["mine", "theirs"],
+  "samples": [
+    [[], []],
+    [[1], [1]],
+    [[1], [0]],
+    [[0], [0]],
+    [
+      [1, 1, 1, 0],
+      [1, 1, 0, 1]
+    ],
+    [
+      [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+      [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]
+    ],
+    [
+      [
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1
+      ],
+      [
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1
+      ]
+    ]
+  ],
+  "outputMin": 0,
+  "outputMax": 1,
+  "stats": {
+    "count": 330,
+    "noise": 0.05,
+    "valid": 330,
+    "rounds": 50,
+    "matches": 54285,
+    "analysis": {
+      "top": [
+        {
+          "place": 1,
+          "payoff": 2.8161,
+          "features": {
+            "nice": 1,
+            "opens": 1,
+            "style": "tft",
+            "forgives": 1,
+            "retaliates": 1,
+            "endgameFrom": 48,
+            "keepVsRough": 0
+          }
+        },
+        {
+          "place": 2,
+          "payoff": 2.8092,
+          "features": {
+            "nice": 0,
+            "opens": 1,
+            "style": "starts",
+            "forgives": 0,
+            "retaliates": 1,
+            "endgameFrom": null,
+            "keepVsRough": 0
+          }
+        },
+        {
+          "place": 3,
+          "payoff": 2.8077,
+          "features": {
+            "nice": 0,
+            "opens": 1,
+            "style": "starts",
+            "forgives": 0,
+            "retaliates": 1,
+            "endgameFrom": null,
+            "keepVsRough": 0
+          }
+        }
+      ],
+      "kind": "truce",
+      "room": {
+        "nice": 0.7697,
+        "opens": 0.9273,
+        "endgame": 0.6939,
+        "forgives": 0.7697,
+        "retaliates": 0.3909,
+        "keepVsRough": 0.0644
+      },
+      "styles": [
+        {
+          "key": "always-throw",
+          "count": 14,
+          "label": "Always throw",
+          "avgPayoff": 1.5192,
+          "bestPayoff": 1.7345
+        },
+        {
+          "key": "starts",
+          "count": 62,
+          "label": "Throws first",
+          "avgPayoff": 2.4475,
+          "bestPayoff": 2.8092
+        },
+        {
+          "key": "grudger",
+          "count": 10,
+          "label": "Grudger",
+          "avgPayoff": 2.4686,
+          "bestPayoff": 2.8001
+        },
+        {
+          "key": "tft",
+          "count": 74,
+          "label": "Tit for tat",
+          "avgPayoff": 2.7324,
+          "bestPayoff": 2.8161
+        },
+        {
+          "key": "forgiving",
+          "count": 166,
+          "label": "Lets one throw go",
+          "avgPayoff": 2.6142,
+          "bestPayoff": 2.7688
+        },
+        {
+          "key": "always-keep",
+          "count": 4,
+          "label": "Always keep",
+          "avgPayoff": 2.4063,
+          "bestPayoff": 2.4691
+        }
+      ],
+      "endgame": {
+        "avgFrom": 48.7991,
+        "keepers": { "count": 25, "avgPayoff": 2.5099 },
+        "throwers": { "count": 229, "avgPayoff": 2.6538 }
+      }
+    },
+    "avgRounds": 50,
+    "truceRate": 0.7496,
+    "bestPayoff": 2.816109,
+    "medianPayoff": 2.630456
+  },
+  "mine": {
+    "round": 2,
+    "submittedAt": "2026-12-16T18:04:11.753+00:00",
+    "versions": 1,
+    "rank": 62,
+    "points": 71.6,
+    "result": {
+      "payoff": 2.726018,
+      "analysis": {
+        "nice": 1,
+        "opens": 1,
+        "style": "forgiving",
+        "forgives": 1,
+        "retaliates": 0,
+        "endgameFrom": 49,
+        "keepVsRough": 0
+      },
+      "invalidInputs": 0
+    }
+  }
+}

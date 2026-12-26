@@ -1,0 +1,170 @@
+{
+  "day": 12,
+  "state": "revealed",
+  "releaseAt": "2026-12-12T15:30:00+00:00",
+  "revealAt": "2026-12-12T18:30:00+00:00",
+  "title": "The North Pole Exchange",
+  "kind": "loop",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [
+      { "n": 30, "answer": "ctbc:100" },
+      {
+        "n": 22,
+        "answer": "ctbc:46,ctbsc:13,ctsc:5,ctsbc:10,cbtsc:10,cstbc:13,csbtc:3"
+      },
+      { "n": 12, "answer": "cbtsc:100" },
+      { "n": 11, "answer": "cstbc:100" },
+      {
+        "n": 7,
+        "answer": "ctbc:42,ctsc:3,ctsbc:8,cbtc:10,cbtsc:3,cbstc:6,csc:27,cstc:1"
+      }
+    ],
+    "loop": {
+      "best": 101.960629,
+      "loops": [
+        {
+          "n": 59,
+          "join": 1.006363,
+          "loop": "CTC",
+          "alone": 1.016796,
+          "candy": 1.006414,
+          "share": 1.48
+        },
+        {
+          "n": 298,
+          "join": 1.0195,
+          "loop": "CTBC",
+          "alone": 1.07106,
+          "candy": 1.019606,
+          "share": 35.57
+        },
+        {
+          "n": 207,
+          "join": 1.015519,
+          "loop": "CTBSC",
+          "alone": 1.058283,
+          "candy": 1.015725,
+          "share": 11.63
+        },
+        {
+          "n": 163,
+          "join": 1.013941,
+          "loop": "CTSC",
+          "alone": 1.041557,
+          "candy": 1.014106,
+          "share": 5.38
+        },
+        {
+          "n": 161,
+          "join": 1.017753,
+          "loop": "CTSBC",
+          "alone": 1.0583,
+          "candy": 1.017965,
+          "share": 6.42
+        },
+        {
+          "n": 60,
+          "join": 1.005151,
+          "loop": "CBC",
+          "alone": 1.016671,
+          "candy": 1.005199,
+          "share": 1.8
+        },
+        {
+          "n": 51,
+          "join": 0.996743,
+          "loop": "CBTC",
+          "alone": 0.980971,
+          "candy": 0.997014,
+          "share": 1.31
+        },
+        {
+          "n": 166,
+          "join": 1.004326,
+          "loop": "CBTSC",
+          "alone": 1.00486,
+          "candy": 1.004634,
+          "share": 9.71
+        },
+        {
+          "n": 47,
+          "join": 1.00115,
+          "loop": "CBSC",
+          "alone": 1.004543,
+          "candy": 1.001373,
+          "share": 1.32
+        },
+        {
+          "n": 39,
+          "join": 0.994005,
+          "loop": "CBSTC",
+          "alone": 0.986716,
+          "candy": 0.99433,
+          "share": 0.67
+        },
+        {
+          "n": 63,
+          "join": 1.00577,
+          "loop": "CSC",
+          "alone": 1.014304,
+          "candy": 1.005826,
+          "share": 3.2
+        },
+        {
+          "n": 46,
+          "join": 0.998515,
+          "loop": "CSTC",
+          "alone": 0.996304,
+          "candy": 0.998752,
+          "share": 0.92
+        },
+        {
+          "n": 223,
+          "join": 1.011627,
+          "loop": "CSTBC",
+          "alone": 1.049474,
+          "candy": 1.011844,
+          "share": 14.22
+        },
+        {
+          "n": 85,
+          "join": 1.009473,
+          "loop": "CSBC",
+          "alone": 1.030608,
+          "candy": 1.009653,
+          "share": 2.82
+        },
+        {
+          "n": 106,
+          "join": 1.001106,
+          "loop": "CSBTC",
+          "alone": 0.994419,
+          "candy": 1.001432,
+          "share": 3.54
+        }
+      ],
+      "median": 101.49508,
+      "players": 389,
+      "bestJoin": ["CTBC"],
+      "quoteUse": [
+        0, 60.49, 14.81, 24.7, 7.93, 0, 61.42, 21.51, 60.83, 14.56, 0, 13.63,
+        31.25, 15.81, 12.78, 0
+      ]
+    },
+    "count": 389,
+    "bestPoints": 96.01
+  },
+  "mine": {
+    "day": 12,
+    "answer": "CTBC:40,CTBSC:40,CSTBC:20",
+    "submittedAt": "2026-12-12T17:41:26.837+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 109,
+    "points": 72.04,
+    "record": { "d": 1, "l": 108, "v": 101.650134, "w": 279 }
+  }
+}

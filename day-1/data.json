@@ -1,0 +1,41 @@
+{
+  "day": 1,
+  "state": "revealed",
+  "releaseAt": "2026-12-01T15:30:00+00:00",
+  "revealAt": "2026-12-01T18:30:00+00:00",
+  "title": "Nine elevenths",
+  "kind": "game",
+  "answerFormat": "number",
+  "answerMin": 0,
+  "answerMax": 100,
+  "maxPoints": 100,
+  "target": 17.767103785904073,
+  "scored": true,
+  "stats": {
+    "top": [
+      { "n": 52, "answer": "0" },
+      { "n": 22, "answer": "20" },
+      { "n": 21, "answer": "22" },
+      { "n": 20, "answer": "18" },
+      { "n": 18, "answer": "25" }
+    ],
+    "bins": [
+      89, 52, 68, 81, 108, 74, 59, 20, 43, 11, 11, 7, 3, 2, 0, 0, 1, 1, 0, 4
+    ],
+    "mean": 21.715349071660533,
+    "count": 634,
+    "binMax": 100,
+    "binMin": 0,
+    "median": 20.465
+  },
+  "mine": {
+    "day": 1,
+    "answer": "24",
+    "submittedAt": "2026-12-01T17:26:28.451+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 211,
+    "points": 92.42,
+    "record": null
+  }
+}

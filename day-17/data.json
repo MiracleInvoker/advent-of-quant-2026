@@ -1,0 +1,65 @@
+{
+  "day": 17,
+  "state": "revealed",
+  "releaseAt": "2026-12-17T15:30:00+00:00",
+  "revealAt": "2026-12-17T18:30:00+00:00",
+  "title": "The Reindeer Fly-Off",
+  "kind": "flyoff",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 346,
+    "custom": {
+      "best": 1.8868,
+      "bands": [
+        { "count": 40, "label": "1-10", "total": 1.5848 },
+        { "count": 35, "label": "11-20", "total": 1.596 },
+        { "count": 17, "label": "21-30", "total": 1.491 },
+        { "count": 50, "label": "31-40", "total": 1.3397 },
+        { "count": 93, "label": "41-50", "total": 1.4163 },
+        { "count": 96, "label": "51-60", "total": 1.6385 },
+        { "count": 11, "label": "61-70", "total": 1.4614 },
+        { "count": 3, "label": "71-80", "total": 1.0622 },
+        { "count": 0, "label": "81-90", "total": 0 },
+        { "count": 1, "label": "91-100", "total": 0.8139 }
+      ],
+      "firsts": [
+        9, 2, 4, 4, 2, 11, 3, 3, 1, 1, 6, 3, 3, 2, 3, 5, 4, 3, 4, 2, 2, 1, 2, 0,
+        1, 3, 2, 1, 0, 5, 4, 1, 4, 1, 6, 6, 4, 5, 5, 14, 5, 11, 10, 1, 10, 6,
+        12, 6, 7, 25, 21, 21, 19, 11, 6, 5, 4, 3, 2, 4, 0, 1, 5, 0, 0, 1, 1, 1,
+        1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 1
+      ],
+      "median": 1.5101,
+      "winner": {
+        "plan": { "after": [11, 12, 14], "first": 56 },
+        "first": 0.8355,
+        "total": 1.8868,
+        "second": 1.0513
+      },
+      "medians": { "after": [34.5, 34, 37.5], "first": 45 },
+      "players": 346,
+      "avgFirst": 0.7191,
+      "avgSecond": 0.7857
+    }
+  },
+  "mine": {
+    "day": 17,
+    "answer": "53|6,8,51",
+    "submittedAt": "2026-12-17T16:04:52.578+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 26,
+    "points": 86.71,
+    "record": {
+      "c": 0.8166,
+      "d": 0,
+      "l": 25,
+      "s": 0.8853,
+      "v": 1.7019,
+      "w": 320
+    }
+  }
+}

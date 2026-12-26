@@ -1,0 +1,43 @@
+{
+  "day": 14,
+  "state": "revealed",
+  "releaseAt": "2026-12-14T15:30:00+00:00",
+  "revealAt": "2026-12-14T18:30:00+00:00",
+  "title": "The Snow Fort Siege",
+  "kind": "forts",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 382,
+    "custom": {
+      "avg": [1.72, 2.9, 4.53, 8.29, 11.44, 15.12, 19.21, 22.21, 24.64, 23.98],
+      "top": {
+        "net": 10082.75,
+        "plan": [2, 2, 2, 3, 2, 1, 25, 31, 32, 3],
+        "hired": 3
+      },
+      "best": 10082.75,
+      "median": 7463.75,
+      "players": 382,
+      "hiredBins": [
+        { "count": 62, "label": "None", "avgNet": 7205.16 },
+        { "count": 67, "label": "1-10", "avgNet": 6940.76 },
+        { "count": 71, "label": "11-25", "avgNet": 7154.52 },
+        { "count": 74, "label": "26-50", "avgNet": 7152.79 },
+        { "count": 96, "label": "51-100", "avgNet": 7897.87 }
+      ]
+    }
+  },
+  "mine": {
+    "day": 14,
+    "answer": "2,1,1,1,2,22,26,29,34,21",
+    "submittedAt": "2026-12-14T18:26:15.417+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 72,
+    "points": 71.49,
+    "record": { "c": 12490, "d": 0, "l": 71, "s": 39, "v": 8775.25, "w": 310 }
+  }
+}

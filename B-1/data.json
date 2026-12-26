@@ -1,0 +1,116 @@
+{
+  "round": 1,
+  "state": "scored",
+  "opensAt": "2026-12-13T15:30:00+00:00",
+  "closesAt": "2026-12-14T18:30:00+00:00",
+  "title": "The maximum game",
+  "params": ["x"],
+  "samples": [[1], [10], [25], [50], [75], [90], [100]],
+  "outputMin": 0,
+  "outputMax": 100,
+  "stats": {
+    "room": 10,
+    "count": 397,
+    "valid": 397,
+    "avgBid": {
+      "x1": 40.008,
+      "x25": 50.237,
+      "x50": 60.947,
+      "x75": 73.693,
+      "x90": 83.846,
+      "x100": 90.214
+    },
+    "rounds": 2000000,
+    "analysis": {
+      "top": [
+        {
+          "place": 1,
+          "payoff": 0.5048,
+          "features": { "bids": [68, 68, 68, 74, 90, 92], "shade": 1.0591 }
+        },
+        {
+          "place": 2,
+          "payoff": 0.5028,
+          "features": { "bids": [73, 73, 73, 80, 90, 91], "shade": 1.1074 }
+        },
+        {
+          "place": 3,
+          "payoff": 0.5001,
+          "features": { "bids": [76, 76, 76, 76, 90, 91], "shade": 1.1149 }
+        }
+      ],
+      "kind": "maximum",
+      "room": {
+        "bids": [43.8589, 50.2368, 60.9471, 73.6927, 83.8463, 90.2141],
+        "shade": 1.0099
+      },
+      "marks": [10, 25, 50, 75, 90, 100],
+      "shading": [
+        {
+          "key": "over",
+          "count": 185,
+          "label": "Above the signal",
+          "avgPayoff": 0.2304,
+          "bestPayoff": 0.5048
+        },
+        {
+          "key": "at",
+          "count": 5,
+          "label": "At the signal",
+          "avgPayoff": 0.261,
+          "bestPayoff": 0.3783
+        },
+        {
+          "key": "s95",
+          "count": 30,
+          "label": "95-99%",
+          "avgPayoff": 0.3635,
+          "bestPayoff": 0.4981
+        },
+        {
+          "key": "s90",
+          "count": 57,
+          "label": "90-95%",
+          "avgPayoff": 0.3517,
+          "bestPayoff": 0.493
+        },
+        {
+          "key": "s80",
+          "count": 110,
+          "label": "80-90%",
+          "avgPayoff": 0.2442,
+          "bestPayoff": 0.4241
+        },
+        {
+          "key": "s60",
+          "count": 5,
+          "label": "60-80%",
+          "avgPayoff": 0.051,
+          "bestPayoff": 0.1669
+        },
+        {
+          "key": "low",
+          "count": 5,
+          "label": "Under 60%",
+          "avgPayoff": 0.1885,
+          "bestPayoff": 0.4733
+        }
+      ]
+    },
+    "bestPayoff": 0.504821,
+    "medianPayoff": 0.262713,
+    "medianStdErr": 0.00119
+  },
+  "mine": {
+    "round": 1,
+    "submittedAt": "2026-12-14T18:20:10.917+00:00",
+    "versions": 1,
+    "rank": 2,
+    "points": 99.47,
+    "result": {
+      "payoff": 0.502845,
+      "analysis": { "bids": [73, 73, 73, 80, 90, 91], "shade": 1.1074 },
+      "invalidInputs": 0
+    }
+  }
+}

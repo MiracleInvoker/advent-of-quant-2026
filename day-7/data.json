@@ -1,0 +1,80 @@
+{
+  "day": 7,
+  "state": "revealed",
+  "releaseAt": "2026-12-07T15:30:00+00:00",
+  "revealAt": "2026-12-07T18:30:00+00:00",
+  "title": "Santa's Wobbly Coins",
+  "kind": "coin",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "coin": {
+      "top": {
+        "h": 0.738682313873583,
+        "n": 5,
+        "hi": 0.8,
+        "lo": 0.7,
+        "cost": 7.03,
+        "heads": 4,
+        "score": 90
+      },
+      "best": 82.97,
+      "flips": 5812,
+      "hBins": [
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 62, 73, 67, 62, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 58, 65, 57, 58, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ],
+      "median": 36.325,
+      "byFlips": [
+        { "n": 18, "avg": -7.03, "label": "None" },
+        { "n": 13, "avg": 8.08, "label": "1-2" },
+        { "n": 30, "avg": 31.13, "label": "3-4" },
+        { "n": 136, "avg": 36.74, "label": "5-6" },
+        { "n": 104, "avg": 19.35, "label": "7-8" },
+        { "n": 76, "avg": 19.74, "label": "9-11" },
+        { "n": 55, "avg": -17.54, "label": "12-15" },
+        { "n": 70, "avg": -407765888.36, "label": "16+" }
+      ],
+      "byWidth": [
+        { "n": 22, "avg": -721259.11, "label": "Under 0.1" },
+        { "n": 81, "avg": -236415735.71, "label": "0.1-0.2" },
+        { "n": 190, "avg": -2021.1, "label": "0.2-0.35" },
+        { "n": 151, "avg": 36.35, "label": "0.35-0.5" },
+        { "n": 12, "avg": 33.25, "label": "0.5-0.7" },
+        { "n": 5, "avg": -313.68, "label": "0.7 or more" }
+      ],
+      "players": 502,
+      "submitted": 461,
+      "medianFlips": 7
+    },
+    "count": 502,
+    "bestPoints": 100
+  },
+  "mine": {
+    "day": 7,
+    "answer": "0.36,0.71",
+    "submittedAt": "2026-12-07T15:37:25.060691+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 311,
+    "points": 38.12,
+    "record": {
+      "d": 0,
+      "l": 310,
+      "p": 15.92,
+      "w": 191,
+      "coin": {
+        "h": 0.34013214449143,
+        "n": 11,
+        "hi": 0.71,
+        "lo": 0.36,
+        "cost": 29.21,
+        "heads": 6,
+        "score": 45.13,
+        "submitted": true
+      }
+    }
+  }
+}

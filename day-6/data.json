@@ -1,0 +1,42 @@
+{
+  "day": 6,
+  "state": "revealed",
+  "releaseAt": "2026-12-06T15:30:00+00:00",
+  "revealAt": "2026-12-06T18:30:00+00:00",
+  "title": "The North Pole Commodity Exchange",
+  "kind": "exchange",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [
+      { "n": 18, "answer": "0,0,0,0,100" },
+      { "n": 17, "answer": "0,0,0,100,0" },
+      { "n": 8, "answer": "0,0,100,0,0" },
+      { "n": 5, "answer": "0,100,0,0,0" },
+      { "n": 4, "answer": "0,0,30,0,70" }
+    ],
+    "count": 469,
+    "exchange": {
+      "avg": [21.45, 5.89, 25.99, 20.7, 25.97],
+      "best": 200,
+      "mult": [1.5, 1, 0.5, 0, 2],
+      "share": [0.2145, 0.0589, 0.2599, 0.207, 0.2597],
+      "median": 105,
+      "bestPlan": [0, 0, 0, 0, 100],
+      "hindsight": { "plan": [0, 0, 0, 0, 100], "coins": 200 },
+      "bestPlanCount": 18
+    },
+    "bestPoints": 98.18
+  },
+  "mine": {
+    "day": 6,
+    "answer": "75,0,0,25,0",
+    "submittedAt": "2026-12-06T16:19:08.215+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 175,
+    "points": 61.86,
+    "record": { "d": 9, "l": 174, "v": 112.5, "w": 285 }
+  }
+}

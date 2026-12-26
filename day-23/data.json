@@ -1,0 +1,53 @@
+{
+  "day": 23,
+  "state": "revealed",
+  "releaseAt": "2026-12-23T15:30:00+00:00",
+  "revealAt": "2026-12-23T18:30:00+00:00",
+  "title": "The Snowball Fight",
+  "kind": "fight",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 310,
+    "custom": {
+      "top": [
+        { "n": 14, "plan": "MMDTTMDT", "rate": 72.01 },
+        { "n": 4, "plan": "MMDDTTMT", "rate": 71.36 },
+        { "n": 9, "plan": "MMDTTMTD", "rate": 71.2 },
+        { "n": 4, "plan": "MMDTTDMT", "rate": 67.64 },
+        { "n": 3, "plan": "MTMDTMDT", "rate": 66.5 }
+      ],
+      "best": 72.01,
+      "ideal": { "plan": "MMDTTMDT", "rate": 71.94 },
+      "byMade": [
+        { "avg": 50.51, "count": 300, "label": "3" },
+        { "avg": 34.87, "count": 10, "label": "4" },
+        { "avg": 0, "count": 0, "label": "5" },
+        { "avg": 0, "count": 0, "label": "6 or more" }
+      ],
+      "byTurn": [19.99, 0, 6.2, 6.92, 24.47, 18.49, 6.7, 11.8, 5.43],
+      "median": 46.28,
+      "players": 310,
+      "popular": [
+        { "n": 51, "plan": "MDDTMDTM", "rate": 61.33 },
+        { "n": 35, "plan": "MDDTMTMT", "rate": 46.28 },
+        { "n": 24, "plan": "MDTMDTMT", "rate": 38.35 },
+        { "n": 14, "plan": "MMDTTMDT", "rate": 72.01 },
+        { "n": 13, "plan": "MDTMTMDT", "rate": 35.92 }
+      ],
+      "distinct": 83
+    }
+  },
+  "mine": {
+    "day": 23,
+    "answer": "MDDTMDTM",
+    "submittedAt": "2026-12-23T16:33:57.587+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 56,
+    "points": 64.18,
+    "record": { "d": 91, "l": 74, "v": 61.33, "w": 144 }
+  }
+}

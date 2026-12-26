@@ -1,0 +1,53 @@
+{
+  "day": 21,
+  "state": "revealed",
+  "releaseAt": "2026-12-21T15:30:00+00:00",
+  "revealAt": "2026-12-21T18:30:00+00:00",
+  "title": "Twenty-One Pips",
+  "kind": "dice",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 319,
+    "custom": {
+      "top": [
+        { "n": 2, "rate": 76.42, "faces": [7, 7, 3, 3, 1, 0] },
+        { "n": 1, "rate": 74.84, "faces": [7, 7, 4, 1, 1, 1] },
+        { "n": 2, "rate": 74.69, "faces": [7, 7, 3, 2, 2, 0] },
+        { "n": 7, "rate": 74.53, "faces": [7, 6, 4, 2, 1, 1] },
+        { "n": 1, "rate": 74.21, "faces": [7, 6, 4, 2, 2, 0] }
+      ],
+      "best": 76.42,
+      "byTop": [
+        { "avg": 38.87, "count": 167, "label": "6 or less" },
+        { "avg": 62.23, "count": 152, "label": "7 to 9" },
+        { "avg": 0, "count": 0, "label": "10 to 14" },
+        { "avg": 0, "count": 0, "label": "15 or more" }
+      ],
+      "ideal": { "rate": 76.33, "faces": [7, 7, 3, 3, 1, 0] },
+      "median": 52.83,
+      "normal": 32.92,
+      "players": 319,
+      "popular": [
+        { "n": 40, "rate": 67.61, "faces": [7, 6, 6, 1, 1, 0] },
+        { "n": 27, "rate": 57.55, "faces": [7, 6, 6, 2, 0, 0] },
+        { "n": 20, "rate": 42.92, "faces": [6, 6, 6, 3, 0, 0] },
+        { "n": 14, "rate": 42.77, "faces": [7, 6, 5, 3, 0, 0] },
+        { "n": 14, "rate": 24.84, "faces": [6, 5, 5, 3, 2, 0] }
+      ],
+      "distinct": 69
+    }
+  },
+  "mine": {
+    "day": 21,
+    "answer": "6,6,4,3,2,0",
+    "submittedAt": "2026-12-21T15:45:35.671+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 229,
+    "points": 37.75,
+    "record": { "d": 110, "l": 146, "v": 36.79, "w": 62 }
+  }
+}

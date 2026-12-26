@@ -1,0 +1,52 @@
+{
+  "day": 8,
+  "state": "revealed",
+  "releaseAt": "2026-12-08T15:30:00+00:00",
+  "revealAt": "2026-12-08T18:30:00+00:00",
+  "title": "The North Pole Gift Rush",
+  "kind": "rush",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "rush": {
+      "best": 135.38,
+      "size": [5000, 4000, 3000, 2500, 2000, 1500, 1000, 4500, 6000],
+      "least": [5, 6],
+      "median": 80.43,
+      "shares": [102, 121, 120, 138, 116, 81, 38, 78, 126],
+      "players": 460,
+      "toppled": false,
+      "bestPlan": { "n": 1, "raw": 135.38, "guess": 68, "picks": [7, 7] },
+      "perShare": [49.02, 33.06, 25, 18.12, 17.24, 18.52, 26.32, 57.69, 47.62],
+      "topPicks": [
+        { "n": 33, "picks": [4, 4] },
+        { "n": 30, "picks": [0, 1] },
+        { "n": 26, "picks": [3, 3] },
+        { "n": 23, "picks": [3, 4] },
+        { "n": 22, "picks": [0, 8] }
+      ],
+      "hindsight": { "raw": 132.5, "picks": [7, 7] },
+      "sackElves": 68
+    },
+    "count": 460,
+    "bestPoints": 100
+  },
+  "mine": {
+    "day": 8,
+    "answer": "A,D,85",
+    "submittedAt": "2026-12-08T16:07:41.217+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 197,
+    "points": 57.3,
+    "record": {
+      "d": 0,
+      "l": 196,
+      "v": 84.14,
+      "w": 263,
+      "rush": { "c": 67.14, "i": 17, "r": 0 }
+    }
+  }
+}

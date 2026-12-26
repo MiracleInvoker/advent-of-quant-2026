@@ -1,0 +1,46 @@
+{
+  "day": 16,
+  "state": "revealed",
+  "releaseAt": "2026-12-16T15:30:00+00:00",
+  "revealAt": "2026-12-16T18:30:00+00:00",
+  "title": "The Ice Quarry",
+  "kind": "quarry",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 350,
+    "custom": {
+      "top": { "gems": [19, 18, 17, 16, 15, 14, 13, 12, 11, 10], "tickets": 0 },
+      "best": 0.6065,
+      "pool": 38,
+      "median": 0.5498,
+      "diggers": [
+        0, 20, 25, 52, 76, 92, 113, 132, 155, 195, 121, 170, 143, 189, 193, 194,
+        236, 227, 219, 228
+      ],
+      "players": 350,
+      "thieves": 230,
+      "tickets": 1663,
+      "perTicket": 0.0229
+    }
+  },
+  "mine": {
+    "day": 16,
+    "answer": "19,18,17,16,15,11,9,7|5",
+    "submittedAt": "2026-12-16T18:02:47.615+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 159,
+    "points": 50.11,
+    "record": {
+      "c": 0.4395,
+      "d": 0,
+      "l": 158,
+      "s": 0.1143,
+      "v": 0.5538,
+      "w": 191
+    }
+  }
+}

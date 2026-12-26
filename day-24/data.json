@@ -1,0 +1,87 @@
+{
+  "day": 24,
+  "state": "revealed",
+  "releaseAt": "2026-12-24T12:30:00+00:00",
+  "revealAt": "2026-12-24T18:30:00+00:00",
+  "title": "Santa's Gift Wall",
+  "kind": "wall",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [],
+    "count": 297,
+    "custom": {
+      "best": 240,
+      "none": 75,
+      "bands": [
+        { "count": 0, "label": "Below 100" },
+        { "count": 77, "label": "100 exactly" },
+        { "count": 28, "label": "101 to 125" },
+        { "count": 52, "label": "126 to 150" },
+        { "count": 57, "label": "151 to 175" },
+        { "count": 83, "label": "Above 175" }
+      ],
+      "gifts": [
+        { "v": 5, "low": 1, "top": 5, "drawn": true, "bidders": 64 },
+        { "v": 10, "low": 3, "top": 26, "drawn": true, "bidders": 85 },
+        { "v": 15, "low": 5, "top": 15, "drawn": true, "bidders": 93 },
+        { "v": 20, "low": 7, "top": 34, "drawn": true, "bidders": 92 },
+        { "v": 25, "low": 9, "top": 24, "drawn": true, "bidders": 86 },
+        { "v": 30, "low": 10, "top": 40, "drawn": true, "bidders": 86 },
+        { "v": 35, "low": 16, "top": 33, "drawn": true, "bidders": 86 },
+        { "v": 40, "low": 16, "top": 31, "drawn": true, "bidders": 91 },
+        { "v": 45, "low": 19, "top": 45, "drawn": true, "bidders": 96 },
+        { "v": 50, "low": 15, "top": 49, "drawn": true, "bidders": 86 },
+        { "v": 55, "low": 22, "top": 51, "drawn": true, "bidders": 107 },
+        { "v": 60, "low": 21, "top": 43, "drawn": true, "bidders": 95 },
+        { "v": 65, "low": 31, "top": 53, "drawn": false, "bidders": 120 },
+        { "v": 70, "low": 27, "top": 61, "drawn": false, "bidders": 95 },
+        { "v": 75, "low": 31, "top": 58, "drawn": true, "bidders": 109 },
+        { "v": 80, "low": 33, "top": 57, "drawn": false, "bidders": 107 },
+        { "v": 85, "low": 35, "top": 68, "drawn": false, "bidders": 110 },
+        { "v": 90, "low": 37, "top": 72, "drawn": false, "bidders": 93 },
+        { "v": 95, "low": 30, "top": 91, "drawn": true, "bidders": 81 },
+        { "v": 100, "low": 25, "top": 100, "drawn": false, "bidders": 70 }
+      ],
+      "ideal": {
+        "coins": 316,
+        "gifts": [
+          { "g": 2, "bid": 4 },
+          { "g": 10, "bid": 16 },
+          { "g": 12, "bid": 22 },
+          { "g": 19, "bid": 31 },
+          { "g": 20, "bid": 26 }
+        ]
+      },
+      "median": 150,
+      "players": 297,
+      "bySpread": [
+        { "avg": 111.14, "count": 7, "label": "1 gift" },
+        { "avg": 165.45, "count": 84, "label": "2 or 3" },
+        { "avg": 160.45, "count": 108, "label": "4 to 6" },
+        { "avg": 128.52, "count": 98, "label": "7 or more" }
+      ],
+      "avgCopies": 2.02
+    }
+  },
+  "mine": {
+    "day": 24,
+    "answer": "1:1,2:1,4:1,11:26,15:34,16:37",
+    "submittedAt": "2026-12-24T18:15:48.99+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 25,
+    "points": 85.09,
+    "record": {
+      "d": 1,
+      "g": 210,
+      "l": 24,
+      "n": 3,
+      "p": 97,
+      "v": 213,
+      "w": 271,
+      "won": [11, 15, 16]
+    }
+  }
+}

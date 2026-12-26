@@ -1,0 +1,73 @@
+{
+  "day": 5,
+  "state": "revealed",
+  "releaseAt": "2026-12-05T15:30:00+00:00",
+  "revealAt": "2026-12-05T18:30:00+00:00",
+  "title": "Santa's Order Book",
+  "kind": "market",
+  "answerFormat": "text",
+  "maxPoints": 100,
+  "scored": true,
+  "stats": {
+    "top": [
+      { "n": 18, "answer": "20,20,0,0/2,2,10,10/1.5,1.5,10,10" },
+      { "n": 15, "answer": "20,20,0,0/1.5,1.5,10,10/1.5,1.5,10,10" },
+      { "n": 7, "answer": "20,20,0,0/2,2,10,10/2,2,10,10" },
+      { "n": 6, "answer": "20,20,0,0/2.5,2.5,10,10/1.5,1.5,10,10" },
+      { "n": 6, "answer": "20,20,10,10/1.5,1.5,10,10/1.5,1.5,10,10" }
+    ],
+    "count": 443,
+    "market": {
+      "best": 5.66,
+      "house": [
+        { "n": 15, "style": "tight", "profit": 2.64 },
+        { "n": 15, "style": "random", "profit": 1.47 },
+        { "n": 10, "style": "naive", "profit": 1.87 },
+        { "n": 30, "style": "wide", "profit": 1.92 },
+        { "n": 30, "style": "normal", "profit": 3.96 }
+      ],
+      "median": 5.01,
+      "players": 443,
+      "seconds": 10.6,
+      "tierAvg": [
+        {
+          "askSize": 5.41,
+          "bidSize": 5.36,
+          "askOffset": 10.07,
+          "bidOffset": 10.04
+        },
+        {
+          "askSize": 8.93,
+          "bidSize": 8.84,
+          "askOffset": 3.1,
+          "bidOffset": 3.11
+        },
+        {
+          "askSize": 9.53,
+          "bidSize": 9.51,
+          "askOffset": 2.49,
+          "bidOffset": 2.47
+        }
+      ],
+      "auctions": 3000000,
+      "bestPlan": "20,20,0,0/1.5,1.5,10,10/1,1,10,10"
+    },
+    "bestPoints": 100
+  },
+  "mine": {
+    "day": 5,
+    "answer": "20,20,0,0/1.5,2,10,10/1.5,1.5,10,10",
+    "submittedAt": "2026-12-05T17:04:17.91+00:00",
+    "changes": 0,
+    "correct": null,
+    "rank": 81,
+    "points": 94.81,
+    "record": {
+      "d": 0,
+      "l": 0,
+      "p": 5.614602430389685,
+      "w": 0,
+      "se": 0.01555130982741171
+    }
+  }
+}
